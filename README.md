@@ -1,5 +1,9 @@
 # boundary-compiler
 
+> **Source snapshot** · [Active development and releases](https://github.com/RecursiveIntell/Libraries/tree/main/boundary-compiler) · [Report an issue](https://github.com/RecursiveIntell/Libraries/issues)
+>
+> This checkout preserves the 0.1.1 implementation. Pin the registry version to reproduce these canonical bytes. Review the workspace canonicalization profiles before migrating.
+
 <!-- last-verified: 2026-08-20 -->
 
 RFC 8785 JSON Canonicalization Scheme (JCS) for Rust, with strict duplicate-key rejection, executable resource ceilings, and content-digest metadata.
