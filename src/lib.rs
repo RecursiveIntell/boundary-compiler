@@ -53,4 +53,13 @@ pub use error::JcsError;
 pub use profile::{
     BoundaryAdmission, BoundaryEnforcementReceipt, BoundaryProfile, EnforcedRule, ResourceCeilings,
 };
+
+// Unpublished canonicalization v2 and registry v1 work, merged from the
+// monorepo copy (D1). Exports are additive; the published digest/profile API
+// above is unchanged.
+pub mod canonical_v2;
+pub mod registry_v1;
+pub use canonical_v2::{
+    canonicalize_json_v2, canonicalize_v2, CanonicalV2Error, VersionedDigestV2,
+};
 pub use schema::SchemaValidator;
