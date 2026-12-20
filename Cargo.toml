@@ -66,6 +66,7 @@ features = ["derive"]
 
 [dependencies.serde_json]
 version = "1.0.149"
+features = ["raw_value"]
 
 [dependencies.sha2]
 version = "0.10"
@@ -87,3 +88,16 @@ priority = -1
 
 [lints.rust]
 unsafe_code = "deny"
+
+[[test]]
+name = "canonical_v2"
+path = "tests/canonical_v2.rs"
+
+[[test]]
+name = "canonical_v2_reference"
+path = "tests/canonical_v2_reference.rs"
+
+[[test]]
+name = "raw_duplicate_admission"
+path = "tests/raw_duplicate_admission.rs"
+

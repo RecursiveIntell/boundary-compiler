@@ -1,3 +1,15 @@
+## Unreleased
+
+### Added
+- Merged the unpublished canonicalization v2 (`canonical_v2`) and `registry_v1` modules from the monorepo copy (D1 canonical-source decision). Exports are additive.
+- Ported RFC 8785 reference fixtures and tests: `canonical_v2`, `canonical_v2_reference`, `raw_duplicate_admission`.
+
+### Fixed (test expectations only; no shipped behavior changed)
+- Legacy `Canonicalizer` emits U+0080 raw (escapes only U+0000–U+001F); test expectation corrected to match published 0.1.1.
+- Legacy key sort is UTF-16 code units (RFC 8785); expected order corrected for U+1F600 vs U+FB33.
+- Malformed JSON on the legacy `parse_and_validate` path returns `InvalidJson`; expectation corrected to match published 0.1.1.
+- Digests are domain-separated and schema-bound; the test now pins that contract instead of comparing against a bare blake3.
+
 # Changelog
 
 All notable changes to `boundary-compiler` are documented here.
